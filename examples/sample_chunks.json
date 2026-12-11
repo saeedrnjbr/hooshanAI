@@ -1,0 +1,1271 @@
+{
+  "description": "Actual parser/chunker output for the bundled sample; generated without database/API invocation. IDs are example-only.",
+  "options": {
+    "child_tokens": 400,
+    "parent_tokens": 1600,
+    "overlap_tokens": 40,
+    "max_chunks": 10000,
+    "normalize_persian": true
+  },
+  "document_title": "راهنمای نمونهٔ شرکت ریتون",
+  "parents": [
+    {
+      "id": "82a9af24-5dad-5325-b99a-7d947f456b5e",
+      "level": "parent",
+      "parent_id": null,
+      "index": 0,
+      "kind": "text",
+      "content": "این سند فقط برای آزمایش سرویس چانک‌سازی ساخته شده است. قواعد و اعداد آن نمونه هستند و نباید به‌عنوان آیین‌نامهٔ واقعی استفاده شوند.",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: (body)\n\nاین سند فقط برای آزمایش سرویس چانک‌سازی ساخته شده است. قواعد و اعداد آن نمونه هستند و نباید به‌عنوان آیین‌نامهٔ واقعی استفاده شوند.",
+      "token_count": 127,
+      "content_hash": "6af15e2a4efa7caca2751e5c763334a58382ca85d02a83ec50c8f4c98f441eb0",
+      "section_path": [],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[2]",
+          "block_index": 1,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 131,
+          "content_start": 0,
+          "content_end": 131,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 0,
+        "context_truncated": false
+      }
+    },
+    {
+      "id": "3eafd8a5-b5f0-5c16-8337-c0cf67534b7e",
+      "level": "parent",
+      "parent_id": null,
+      "index": 1,
+      "kind": "mixed",
+      "content": "کارکنان درخواست مرخصی خود را در سامانه ثبت می‌کنند. درخواست باید شامل تاریخ شروع، تاریخ پایان و نام جانشین باشد. مدیر مستقیم پس از بررسی برنامهٔ تیم، نتیجه را اعلام می‌کند.\n\nتاریخ‌های پیشنهادی را در سامانه وارد کنید.\n\nنام جانشین و اطلاعات تماس را ثبت کنید.\n\nتا دریافت تأیید مدیر، درخواست قطعی نیست.",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > درخواست مرخصی\n\nکارکنان درخواست مرخصی خود را در سامانه ثبت می‌کنند. درخواست باید شامل تاریخ شروع، تاریخ پایان و نام جانشین باشد. مدیر مستقیم پس از بررسی برنامهٔ تیم، نتیجه را اعلام می‌کند.\n\nتاریخ‌های پیشنهادی را در سامانه وارد کنید.\n\nنام جانشین و اطلاعات تماس را ثبت کنید.\n\nتا دریافت تأیید مدیر، درخواست قطعی نیست.",
+      "token_count": 243,
+      "content_hash": "3135b1cac73b23524f0dcd43af4ab3350099d8085a4154488cf5ccaf9324db38",
+      "section_path": [
+        "مرخصی",
+        "درخواست مرخصی"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[5]",
+          "block_index": 4,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 172,
+          "content_start": 0,
+          "content_end": 172,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[6]",
+          "block_index": 5,
+          "kind": "list",
+          "char_start": 0,
+          "char_end": 42,
+          "content_start": 174,
+          "content_end": 216,
+          "attributes": {
+            "style_name": "List Number",
+            "numbering_id": 5,
+            "list_level": 0,
+            "number_format": "decimal",
+            "marker_template": "%1.",
+            "automatic_marker_rendered": false
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[7]",
+          "block_index": 6,
+          "kind": "list",
+          "char_start": 0,
+          "char_end": 38,
+          "content_start": 218,
+          "content_end": 256,
+          "attributes": {
+            "style_name": "List Number",
+            "numbering_id": 5,
+            "list_level": 0,
+            "number_format": "decimal",
+            "marker_template": "%1.",
+            "automatic_marker_rendered": false
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[8]",
+          "block_index": 7,
+          "kind": "list",
+          "char_start": 0,
+          "char_end": 40,
+          "content_start": 258,
+          "content_end": 298,
+          "attributes": {
+            "style_name": "List Number",
+            "numbering_id": 5,
+            "list_level": 0,
+            "number_format": "decimal",
+            "marker_template": "%1.",
+            "automatic_marker_rendered": false
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 2,
+        "context_truncated": false
+      }
+    },
+    {
+      "id": "4b1aa94b-8411-58ba-81d5-1082878c9fd4",
+      "level": "parent",
+      "parent_id": null,
+      "index": 2,
+      "kind": "text",
+      "content": "بند آزمایشی 1: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 2: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 3: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 4: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 5: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 6: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 7: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 8: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\n\nبند آزمایشی 1: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 2: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 3: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 4: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 5: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 6: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 7: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 8: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.",
+      "token_count": 1467,
+      "content_hash": "80cb2fac73274adf3e82073affc70c5e0ee43f208f8babb7f13896c7d10dc501",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[10]",
+          "block_index": 9,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 0,
+          "content_end": 253,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[11]",
+          "block_index": 10,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 255,
+          "content_end": 508,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[12]",
+          "block_index": 11,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 510,
+          "content_end": 763,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[13]",
+          "block_index": 12,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 765,
+          "content_end": 1018,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[14]",
+          "block_index": 13,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 1020,
+          "content_end": 1273,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[15]",
+          "block_index": 14,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 1275,
+          "content_end": 1528,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[16]",
+          "block_index": 15,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 1530,
+          "content_end": 1783,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[17]",
+          "block_index": 16,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 1785,
+          "content_end": 2038,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false
+      }
+    },
+    {
+      "id": "b396d9d4-1e05-5c48-9854-ab9f7460c747",
+      "level": "parent",
+      "parent_id": null,
+      "index": 3,
+      "kind": "text",
+      "content": "بند آزمایشی 9: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 10: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 11: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 12: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nجدول نمونهٔ مدارک مرخصی",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\n\nبند آزمایشی 9: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 10: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 11: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 12: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nجدول نمونهٔ مدارک مرخصی",
+      "token_count": 774,
+      "content_hash": "1cd0af80647968059fcaa68db41bf0e2ff4a438d76b0e32c45035d17da20819c",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[18]",
+          "block_index": 17,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 0,
+          "content_end": 253,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[19]",
+          "block_index": 18,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 254,
+          "content_start": 255,
+          "content_end": 509,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[20]",
+          "block_index": 19,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 254,
+          "content_start": 511,
+          "content_end": 765,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[21]",
+          "block_index": 20,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 254,
+          "content_start": 767,
+          "content_end": 1021,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[22]",
+          "block_index": 21,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 23,
+          "content_start": 1023,
+          "content_end": 1046,
+          "attributes": {
+            "style_name": "Caption",
+            "caption": true
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false
+      }
+    },
+    {
+      "id": "8ad65633-a41e-5926-8270-a5ca6cea4387",
+      "level": "parent",
+      "parent_id": null,
+      "index": 4,
+      "kind": "table",
+      "content": "| نوع درخواست | مدرک | تأییدکننده |\n| --- | --- | --- |\n| استحقاقی | فرم درخواست | مدیر مستقیم |\n| استعلاجی | گواهی مربوط | منابع انسانی |\n| بدون حقوق | درخواست کتبی | مدیر واحد |",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\nCaption: جدول نمونهٔ مدارک مرخصی\n\n| نوع درخواست | مدرک | تأییدکننده |\n| --- | --- | --- |\n| استحقاقی | فرم درخواست | مدیر مستقیم |\n| استعلاجی | گواهی مربوط | منابع انسانی |\n| بدون حقوق | درخواست کتبی | مدیر واحد |",
+      "token_count": 178,
+      "content_hash": "718df8c206efc78618ffd41d666266405df4254a8e7014c86342495d13f6ba2c",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:tbl[1]",
+          "block_index": 22,
+          "kind": "table",
+          "attributes": {
+            "table_columns": 3,
+            "table_rows": 4,
+            "expanded_merged_cells": false,
+            "omitted_grid_cells_padded": false,
+            "explicit_header_rows": 1,
+            "caption": "جدول نمونهٔ مدارک مرخصی"
+          },
+          "row_start": 0,
+          "row_end": 1,
+          "role": "header"
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:tbl[1]",
+          "block_index": 22,
+          "kind": "table",
+          "attributes": {
+            "table_columns": 3,
+            "table_rows": 4,
+            "expanded_merged_cells": false,
+            "omitted_grid_cells_padded": false,
+            "explicit_header_rows": 1,
+            "caption": "جدول نمونهٔ مدارک مرخصی"
+          },
+          "row_start": 1,
+          "row_end": 4,
+          "role": "data"
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false,
+        "table_mode": "markdown",
+        "header_rows": 1,
+        "synthetic_headers": false,
+        "table_index": 22,
+        "table_caption": "جدول نمونهٔ مدارک مرخصی",
+        "overlap_tokens": 0
+      }
+    },
+    {
+      "id": "1a517747-64b7-5ecd-9b99-6a3931f7b802",
+      "level": "parent",
+      "parent_id": null,
+      "index": 5,
+      "kind": "text",
+      "content": "هر تجهیز با شناسهٔ دارایی ثبت می‌شود. در زمان تحویل، مشخصات تجهیز و نام تحویل‌گیرنده در فرم ثبت می‌شود. درخواست تعمیر باید با همان شناسه ارسال شود.",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: تجهیزات\n\nهر تجهیز با شناسهٔ دارایی ثبت می‌شود. در زمان تحویل، مشخصات تجهیز و نام تحویل‌گیرنده در فرم ثبت می‌شود. درخواست تعمیر باید با همان شناسه ارسال شود.",
+      "token_count": 137,
+      "content_hash": "41f2e44cae9c8aa1e2eff528fddbbc9d36ba5b030b7601886b56fc1b2821a19d",
+      "section_path": [
+        "تجهیزات"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[24]",
+          "block_index": 24,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 147,
+          "content_start": 0,
+          "content_end": 147,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 4,
+        "context_truncated": false
+      }
+    },
+    {
+      "id": "a2f2d71b-13fd-544b-a52b-e5416a34a00f",
+      "level": "parent",
+      "parent_id": null,
+      "index": 6,
+      "kind": "text",
+      "content": "برای پیگیری درخواست پشتیبانی، شناسهٔ درخواست را به واحد مربوط اعلام کنید. در این متن، کاراکترهای فارسی و نیم‌فاصله، مانند می‌شود و به‌روزرسانی، حفظ می‌شوند.",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: تجهیزات > پشتیبانی\n\nبرای پیگیری درخواست پشتیبانی، شناسهٔ درخواست را به واحد مربوط اعلام کنید. در این متن، کاراکترهای فارسی و نیم‌فاصله، مانند می‌شود و به‌روزرسانی، حفظ می‌شوند.",
+      "token_count": 153,
+      "content_hash": "922e2bda66c4bf37d3013372c6b9ac31d08a4f69132000cda57985135fc5597a",
+      "section_path": [
+        "تجهیزات",
+        "پشتیبانی"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[26]",
+          "block_index": 26,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 156,
+          "content_start": 0,
+          "content_end": 156,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 5,
+        "context_truncated": false
+      }
+    }
+  ],
+  "children": [
+    {
+      "id": "eaaec635-b597-54b1-9c92-d796fd47dfe0",
+      "level": "child",
+      "parent_id": "82a9af24-5dad-5325-b99a-7d947f456b5e",
+      "index": 0,
+      "kind": "text",
+      "content": "این سند فقط برای آزمایش سرویس چانک‌سازی ساخته شده است. قواعد و اعداد آن نمونه هستند و نباید به‌عنوان آیین‌نامهٔ واقعی استفاده شوند.",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: (body)\n\nاین سند فقط برای آزمایش سرویس چانک‌سازی ساخته شده است. قواعد و اعداد آن نمونه هستند و نباید به‌عنوان آیین‌نامهٔ واقعی استفاده شوند.",
+      "token_count": 127,
+      "content_hash": "6af15e2a4efa7caca2751e5c763334a58382ca85d02a83ec50c8f4c98f441eb0",
+      "section_path": [],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[2]",
+          "block_index": 1,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 131,
+          "content_start": 0,
+          "content_end": 131,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 0,
+        "context_truncated": false,
+        "parent_char_start": 0,
+        "parent_char_end": 131,
+        "new_content_start": 0,
+        "overlap_characters": 0,
+        "overlap_tokens": 0
+      }
+    },
+    {
+      "id": "a6a0cbec-9365-57cf-83fc-7e184486a46c",
+      "level": "child",
+      "parent_id": "3eafd8a5-b5f0-5c16-8337-c0cf67534b7e",
+      "index": 1,
+      "kind": "mixed",
+      "content": "کارکنان درخواست مرخصی خود را در سامانه ثبت می‌کنند. درخواست باید شامل تاریخ شروع، تاریخ پایان و نام جانشین باشد. مدیر مستقیم پس از بررسی برنامهٔ تیم، نتیجه را اعلام می‌کند.\n\nتاریخ‌های پیشنهادی را در سامانه وارد کنید.\n\nنام جانشین و اطلاعات تماس را ثبت کنید.\n\nتا دریافت تأیید مدیر، درخواست قطعی نیست.",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > درخواست مرخصی\n\nکارکنان درخواست مرخصی خود را در سامانه ثبت می‌کنند. درخواست باید شامل تاریخ شروع، تاریخ پایان و نام جانشین باشد. مدیر مستقیم پس از بررسی برنامهٔ تیم، نتیجه را اعلام می‌کند.\n\nتاریخ‌های پیشنهادی را در سامانه وارد کنید.\n\nنام جانشین و اطلاعات تماس را ثبت کنید.\n\nتا دریافت تأیید مدیر، درخواست قطعی نیست.",
+      "token_count": 243,
+      "content_hash": "3135b1cac73b23524f0dcd43af4ab3350099d8085a4154488cf5ccaf9324db38",
+      "section_path": [
+        "مرخصی",
+        "درخواست مرخصی"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[5]",
+          "block_index": 4,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 172,
+          "content_start": 0,
+          "content_end": 172,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[6]",
+          "block_index": 5,
+          "kind": "list",
+          "char_start": 0,
+          "char_end": 42,
+          "content_start": 174,
+          "content_end": 216,
+          "attributes": {
+            "style_name": "List Number",
+            "numbering_id": 5,
+            "list_level": 0,
+            "number_format": "decimal",
+            "marker_template": "%1.",
+            "automatic_marker_rendered": false
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[7]",
+          "block_index": 6,
+          "kind": "list",
+          "char_start": 0,
+          "char_end": 38,
+          "content_start": 218,
+          "content_end": 256,
+          "attributes": {
+            "style_name": "List Number",
+            "numbering_id": 5,
+            "list_level": 0,
+            "number_format": "decimal",
+            "marker_template": "%1.",
+            "automatic_marker_rendered": false
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[8]",
+          "block_index": 7,
+          "kind": "list",
+          "char_start": 0,
+          "char_end": 40,
+          "content_start": 258,
+          "content_end": 298,
+          "attributes": {
+            "style_name": "List Number",
+            "numbering_id": 5,
+            "list_level": 0,
+            "number_format": "decimal",
+            "marker_template": "%1.",
+            "automatic_marker_rendered": false
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 2,
+        "context_truncated": false,
+        "parent_char_start": 0,
+        "parent_char_end": 298,
+        "new_content_start": 0,
+        "overlap_characters": 0,
+        "overlap_tokens": 0
+      }
+    },
+    {
+      "id": "4482ed74-e2f6-5129-8e92-3004aa36379b",
+      "level": "child",
+      "parent_id": "4b1aa94b-8411-58ba-81d5-1082878c9fd4",
+      "index": 2,
+      "kind": "text",
+      "content": "بند آزمایشی 1: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 2: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\n\nبند آزمایشی 1: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 2: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "token_count": 399,
+      "content_hash": "d0ed2d66f9dc9a500fbb85cd3a955d546acf606e1c9c7b2686cf15e87cca66fe",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[10]",
+          "block_index": 9,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 0,
+          "content_end": 253,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[11]",
+          "block_index": 10,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 255,
+          "content_end": 508,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false,
+        "parent_char_start": 0,
+        "parent_char_end": 510,
+        "new_content_start": 0,
+        "overlap_characters": 0,
+        "overlap_tokens": 0
+      }
+    },
+    {
+      "id": "5c868461-f392-5dae-b10f-5bcf2834212a",
+      "level": "child",
+      "parent_id": "4b1aa94b-8411-58ba-81d5-1082878c9fd4",
+      "index": 3,
+      "kind": "text",
+      "content": "ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 3: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\n\nایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 3: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "token_count": 257,
+      "content_hash": "72e214d01f361b7cd022d539d0d0c184ee6793aa65dbe295181b9ad2286cf354",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[11]",
+          "block_index": 10,
+          "kind": "text",
+          "char_start": 203,
+          "char_end": 253,
+          "content_start": 0,
+          "content_end": 50,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[12]",
+          "block_index": 11,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 52,
+          "content_end": 305,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false,
+        "parent_char_start": 458,
+        "parent_char_end": 765,
+        "new_content_start": 510,
+        "overlap_characters": 52,
+        "overlap_tokens": 36
+      }
+    },
+    {
+      "id": "0e92d5c1-8a4b-56a8-943e-f3a1a7978a7c",
+      "level": "child",
+      "parent_id": "4b1aa94b-8411-58ba-81d5-1082878c9fd4",
+      "index": 4,
+      "kind": "text",
+      "content": "ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 4: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\n\nایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 4: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "token_count": 257,
+      "content_hash": "f0207f20546e2644292678cd8cfbb1d5ba4c3d448f6cf59d152d4b6f818b7819",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[12]",
+          "block_index": 11,
+          "kind": "text",
+          "char_start": 203,
+          "char_end": 253,
+          "content_start": 0,
+          "content_end": 50,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[13]",
+          "block_index": 12,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 52,
+          "content_end": 305,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false,
+        "parent_char_start": 713,
+        "parent_char_end": 1020,
+        "new_content_start": 765,
+        "overlap_characters": 52,
+        "overlap_tokens": 36
+      }
+    },
+    {
+      "id": "95b3466a-4d10-5cd5-b1e4-7a9236c70da8",
+      "level": "child",
+      "parent_id": "4b1aa94b-8411-58ba-81d5-1082878c9fd4",
+      "index": 5,
+      "kind": "text",
+      "content": "ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 5: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\n\nایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 5: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "token_count": 257,
+      "content_hash": "3f948b1c2c3d33cf3c244dda8c465a54a4a2780fe9dd1a71b9240b6ce8eb1deb",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[13]",
+          "block_index": 12,
+          "kind": "text",
+          "char_start": 203,
+          "char_end": 253,
+          "content_start": 0,
+          "content_end": 50,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[14]",
+          "block_index": 13,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 52,
+          "content_end": 305,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false,
+        "parent_char_start": 968,
+        "parent_char_end": 1275,
+        "new_content_start": 1020,
+        "overlap_characters": 52,
+        "overlap_tokens": 36
+      }
+    },
+    {
+      "id": "27113756-82cf-5048-ba06-8e56012688d5",
+      "level": "child",
+      "parent_id": "4b1aa94b-8411-58ba-81d5-1082878c9fd4",
+      "index": 6,
+      "kind": "text",
+      "content": "ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 6: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\n\nایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 6: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "token_count": 257,
+      "content_hash": "d74d03adb33f3961b4971caa891672ac717318a357d50d7826662a9519c34396",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[14]",
+          "block_index": 13,
+          "kind": "text",
+          "char_start": 203,
+          "char_end": 253,
+          "content_start": 0,
+          "content_end": 50,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[15]",
+          "block_index": 14,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 52,
+          "content_end": 305,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false,
+        "parent_char_start": 1223,
+        "parent_char_end": 1530,
+        "new_content_start": 1275,
+        "overlap_characters": 52,
+        "overlap_tokens": 36
+      }
+    },
+    {
+      "id": "7ea05a31-5873-5d1e-b5d4-8b4b80d3a5f9",
+      "level": "child",
+      "parent_id": "4b1aa94b-8411-58ba-81d5-1082878c9fd4",
+      "index": 7,
+      "kind": "text",
+      "content": "ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 7: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\n\nایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 7: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "token_count": 257,
+      "content_hash": "9e8db5a52ebcc67b5356a97821c8e385b238989c712a552ba981810b9b8afe2f",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[15]",
+          "block_index": 14,
+          "kind": "text",
+          "char_start": 203,
+          "char_end": 253,
+          "content_start": 0,
+          "content_end": 50,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[16]",
+          "block_index": 15,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 52,
+          "content_end": 305,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false,
+        "parent_char_start": 1478,
+        "parent_char_end": 1785,
+        "new_content_start": 1530,
+        "overlap_characters": 52,
+        "overlap_tokens": 36
+      }
+    },
+    {
+      "id": "db79f9d2-7034-5dc5-954b-86bde1827e44",
+      "level": "child",
+      "parent_id": "4b1aa94b-8411-58ba-81d5-1082878c9fd4",
+      "index": 8,
+      "kind": "text",
+      "content": "ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 8: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\n\nایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 8: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.",
+      "token_count": 257,
+      "content_hash": "20a7f5b1c413d36f16a30eb91aaff943b01402bd393021517930a09a95a59f72",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[16]",
+          "block_index": 15,
+          "kind": "text",
+          "char_start": 203,
+          "char_end": 253,
+          "content_start": 0,
+          "content_end": 50,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[17]",
+          "block_index": 16,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 52,
+          "content_end": 305,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false,
+        "parent_char_start": 1733,
+        "parent_char_end": 2038,
+        "new_content_start": 1785,
+        "overlap_characters": 52,
+        "overlap_tokens": 36
+      }
+    },
+    {
+      "id": "fc014a92-91a1-5f98-a5b5-63c8838cfd1b",
+      "level": "child",
+      "parent_id": "b396d9d4-1e05-5c48-9854-ab9f7460c747",
+      "index": 9,
+      "kind": "text",
+      "content": "بند آزمایشی 9: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 10: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\n\nبند آزمایشی 9: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 10: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "token_count": 399,
+      "content_hash": "fdfe4fba09c3df1a81ed7a72fbe21b372c42f723978d1372d26f088a6b3cf873",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[18]",
+          "block_index": 17,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 253,
+          "content_start": 0,
+          "content_end": 253,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[19]",
+          "block_index": 18,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 254,
+          "content_start": 255,
+          "content_end": 509,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false,
+        "parent_char_start": 0,
+        "parent_char_end": 511,
+        "new_content_start": 0,
+        "overlap_characters": 0,
+        "overlap_tokens": 0
+      }
+    },
+    {
+      "id": "fe41378a-0442-5631-9829-640ddc49fdb7",
+      "level": "child",
+      "parent_id": "b396d9d4-1e05-5c48-9854-ab9f7460c747",
+      "index": 10,
+      "kind": "text",
+      "content": "ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 11: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\n\nایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 11: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\n",
+      "token_count": 257,
+      "content_hash": "cca011e1c1877c6df444e196c785061cdb05a105bcf2bc8995215735dedd9876",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[19]",
+          "block_index": 18,
+          "kind": "text",
+          "char_start": 204,
+          "char_end": 254,
+          "content_start": 0,
+          "content_end": 50,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[20]",
+          "block_index": 19,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 254,
+          "content_start": 52,
+          "content_end": 306,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false,
+        "parent_char_start": 459,
+        "parent_char_end": 767,
+        "new_content_start": 511,
+        "overlap_characters": 52,
+        "overlap_tokens": 36
+      }
+    },
+    {
+      "id": "13dd06f7-71f1-5722-a967-bba3961bb32d",
+      "level": "child",
+      "parent_id": "b396d9d4-1e05-5c48-9854-ab9f7460c747",
+      "index": 11,
+      "kind": "text",
+      "content": "ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 12: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nجدول نمونهٔ مدارک مرخصی",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\n\nایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nبند آزمایشی 12: مدارک هر درخواست باید خوانا و مرتبط با همان درخواست باشند. در صورت ناقص بودن اطلاعات، مسئول منابع انسانی درخواست اصلاح می‌فرستد. کارمند می‌تواند توضیح تکمیلی را به همان درخواست اضافه کند؛ ایجاد درخواست جدید برای یک موضوع یکسان ضروری نیست.\n\nجدول نمونهٔ مدارک مرخصی",
+      "token_count": 276,
+      "content_hash": "49d33776964045d42b13f98982c500fad3ebfe143d7e4f87630e92b0f4f0a4f9",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[20]",
+          "block_index": 19,
+          "kind": "text",
+          "char_start": 204,
+          "char_end": 254,
+          "content_start": 0,
+          "content_end": 50,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[21]",
+          "block_index": 20,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 254,
+          "content_start": 52,
+          "content_end": 306,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[22]",
+          "block_index": 21,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 23,
+          "content_start": 308,
+          "content_end": 331,
+          "attributes": {
+            "style_name": "Caption",
+            "caption": true
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false,
+        "parent_char_start": 715,
+        "parent_char_end": 1046,
+        "new_content_start": 767,
+        "overlap_characters": 52,
+        "overlap_tokens": 36
+      }
+    },
+    {
+      "id": "b4e80a8d-a77d-59d1-852c-a61c34db8355",
+      "level": "child",
+      "parent_id": "8ad65633-a41e-5926-8270-a5ca6cea4387",
+      "index": 12,
+      "kind": "table",
+      "content": "| نوع درخواست | مدرک | تأییدکننده |\n| --- | --- | --- |\n| استحقاقی | فرم درخواست | مدیر مستقیم |\n| استعلاجی | گواهی مربوط | منابع انسانی |\n| بدون حقوق | درخواست کتبی | مدیر واحد |",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: مرخصی > مدارک و شرایط\nCaption: جدول نمونهٔ مدارک مرخصی\n\n| نوع درخواست | مدرک | تأییدکننده |\n| --- | --- | --- |\n| استحقاقی | فرم درخواست | مدیر مستقیم |\n| استعلاجی | گواهی مربوط | منابع انسانی |\n| بدون حقوق | درخواست کتبی | مدیر واحد |",
+      "token_count": 178,
+      "content_hash": "718df8c206efc78618ffd41d666266405df4254a8e7014c86342495d13f6ba2c",
+      "section_path": [
+        "مرخصی",
+        "مدارک و شرایط"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:tbl[1]",
+          "block_index": 22,
+          "kind": "table",
+          "attributes": {
+            "table_columns": 3,
+            "table_rows": 4,
+            "expanded_merged_cells": false,
+            "omitted_grid_cells_padded": false,
+            "explicit_header_rows": 1,
+            "caption": "جدول نمونهٔ مدارک مرخصی"
+          },
+          "row_start": 0,
+          "row_end": 1,
+          "role": "header"
+        },
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:tbl[1]",
+          "block_index": 22,
+          "kind": "table",
+          "attributes": {
+            "table_columns": 3,
+            "table_rows": 4,
+            "expanded_merged_cells": false,
+            "omitted_grid_cells_padded": false,
+            "explicit_header_rows": 1,
+            "caption": "جدول نمونهٔ مدارک مرخصی"
+          },
+          "row_start": 1,
+          "row_end": 4,
+          "role": "data"
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 3,
+        "context_truncated": false,
+        "table_mode": "markdown",
+        "header_rows": 1,
+        "synthetic_headers": false,
+        "table_index": 22,
+        "table_caption": "جدول نمونهٔ مدارک مرخصی",
+        "overlap_tokens": 0
+      }
+    },
+    {
+      "id": "d96a34f1-9a69-519f-9ad1-950a5abf7bc2",
+      "level": "child",
+      "parent_id": "1a517747-64b7-5ecd-9b99-6a3931f7b802",
+      "index": 13,
+      "kind": "text",
+      "content": "هر تجهیز با شناسهٔ دارایی ثبت می‌شود. در زمان تحویل، مشخصات تجهیز و نام تحویل‌گیرنده در فرم ثبت می‌شود. درخواست تعمیر باید با همان شناسه ارسال شود.",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: تجهیزات\n\nهر تجهیز با شناسهٔ دارایی ثبت می‌شود. در زمان تحویل، مشخصات تجهیز و نام تحویل‌گیرنده در فرم ثبت می‌شود. درخواست تعمیر باید با همان شناسه ارسال شود.",
+      "token_count": 137,
+      "content_hash": "41f2e44cae9c8aa1e2eff528fddbbc9d36ba5b030b7601886b56fc1b2821a19d",
+      "section_path": [
+        "تجهیزات"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[24]",
+          "block_index": 24,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 147,
+          "content_start": 0,
+          "content_end": 147,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 4,
+        "context_truncated": false,
+        "parent_char_start": 0,
+        "parent_char_end": 147,
+        "new_content_start": 0,
+        "overlap_characters": 0,
+        "overlap_tokens": 0
+      }
+    },
+    {
+      "id": "8f7bfdb3-ae52-5803-bfbc-f8e4c73f9f83",
+      "level": "child",
+      "parent_id": "a2f2d71b-13fd-544b-a52b-e5416a34a00f",
+      "index": 14,
+      "kind": "text",
+      "content": "برای پیگیری درخواست پشتیبانی، شناسهٔ درخواست را به واحد مربوط اعلام کنید. در این متن، کاراکترهای فارسی و نیم‌فاصله، مانند می‌شود و به‌روزرسانی، حفظ می‌شوند.",
+      "embedding_text": "Document: راهنمای نمونهٔ شرکت ریتون\nSection: تجهیزات > پشتیبانی\n\nبرای پیگیری درخواست پشتیبانی، شناسهٔ درخواست را به واحد مربوط اعلام کنید. در این متن، کاراکترهای فارسی و نیم‌فاصله، مانند می‌شود و به‌روزرسانی، حفظ می‌شوند.",
+      "token_count": 153,
+      "content_hash": "922e2bda66c4bf37d3013372c6b9ac31d08a4f69132000cda57985135fc5597a",
+      "section_path": [
+        "تجهیزات",
+        "پشتیبانی"
+      ],
+      "source_spans": [
+        {
+          "source_ref": "/word/document.xml/w:document/w:body/w:p[26]",
+          "block_index": 26,
+          "kind": "text",
+          "char_start": 0,
+          "char_end": 156,
+          "content_start": 0,
+          "content_end": 156,
+          "attributes": {
+            "style_name": "Normal"
+          }
+        }
+      ],
+      "metadata": {
+        "document_title": "راهنمای نمونهٔ شرکت ریتون",
+        "tokenizer": "tiktoken:0.14.0:cl100k_base:ordinary",
+        "section_id": 5,
+        "context_truncated": false,
+        "parent_char_start": 0,
+        "parent_char_end": 156,
+        "new_content_start": 0,
+        "overlap_characters": 0,
+        "overlap_tokens": 0
+      }
+    }
+  ],
+  "warnings": [
+    "automatic_list_markers: List nesting and numbering metadata are retained; Word-generated bullet/number labels are not rendered into source text.",
+    "heading_only_sections: Headings without body content are retained in descendant paths when applicable, but do not produce standalone chunks."
+  ]
+}

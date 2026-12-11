@@ -1,0 +1,15 @@
+# Runflare: install dependencies, not the local app (no -e . / file:///app).
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+gunicorn>=23,<25
+sqlmodel>=0.0.27,<0.1
+httpx[socks]>=0.28,<0.29
+psycopg[binary]>=3.2,<4
+pydantic-settings>=2.6,<3
+python-docx==1.2.0
+openpyxl>=3.1,<4
+PyMuPDF>=1.26,<2
+tiktoken>=0.8,<1
+alembic>=1.14,<2
+pgvector>=0.4,<1
+tree-sitter-language-pack>=0.10,<1
